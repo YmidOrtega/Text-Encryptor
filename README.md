@@ -30,9 +30,10 @@ icon/            SVG icons
 ---
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/img/plate-dark.svg" />
-  <img src="docs/img/plate-light.svg" alt="Plate: Text Encryptor, handbuilt by Ymid Ortega, HTML, CSS, JavaScript, Alura Latam challenge, 2024. Serial: hecho a mano becomes henterchober ai mainober" width="880" />
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/seal-dark.svg" />
+  <img src="docs/img/seal-light.svg" alt="Seal: Text Encryptor, handbuilt by Ymid, HTML, CSS, JavaScript, Alura Latam challenge, 2024. Serial: hecho a mano becomes henterchober ai mainober" width="880" />
 </picture>
 
 <sub>The serial is the page's own cipher at work: `vowelReplacement("hecho a mano")`, Spanish for
-"handmade", run from `src/script.js`. By [Ymid Ortega](https://github.com/YmidOrtega).</sub>
+"handmade", run from `src/script.js`.
+Each tick of the ring is a letter; the wine ones are those the cipher adds. By [Ymid Ortega](https://github.com/YmidOrtega).</sub>
